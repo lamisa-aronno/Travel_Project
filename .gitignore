@@ -1,0 +1,5 @@
+# local tooling
+.claude/
+.vercel/
+# design reference mockup (Dribbble shot, not ours to redistribute)
+img/

@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aronno Travels | Travel & Tourism Agency</title>
+  <meta name="description" content="Aronno Travels – plan group tours, transport and guided trips to the world's most beautiful places.">
+
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ TOP BAR ============ -->
+  <div class="topbar d-none d-lg-block">
+    <div class="container d-flex justify-content-between align-items-center">
+      <ul class="list-inline mb-0">
+        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> 12 Gulshan Avenue, Dhaka 1212</li>
+        <li class="list-inline-item"><i class="bi bi-envelope"></i> hello@aronnotravels.com</li>
+        <li class="list-inline-item"><i class="bi bi-telephone"></i> +880 1700 000 000</li>
+      </ul>
+      <div class="social-mini">
+        <span>Follow Us On:</span>
+        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home"><i class="bi bi-airplane-fill"></i> Aronno<span>Travels</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tours">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#booking">Booking</a></li>
+        </ul>
+        <a href="#booking" class="btn btn-brand">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <h1 class="hero-title">Making The World <span class="globe">🌍</span> Your Playground</h1>
+          <p class="hero-text">Unrivaled expertise for unique travel experiences. We're here to take you to your dream destinations — safely, smartly and in style.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#locations" class="btn btn-brand btn-lg">Let's Explore <i class="bi bi-arrow-right"></i></a>
+            <a href="#booking" class="btn btn-outline-brand btn-lg">Get Free Quote</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>12K+</strong><span>Happy Travelers</span></div>
+            <div><strong>80+</strong><span>Destinations</span></div>
+            <div><strong>4.9</strong><span><i class="bi bi-star-fill"></i> Rating</span></div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <div class="hero-visual">
+            <div class="hero-blob"></div>
+            <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=900&q=80&auto=format&fit=crop" alt="Happy traveler with a backpack" class="hero-img">
+            <div class="float-card fc-1">
+              <i class="bi bi-shield-check"></i>
+              <div><strong>100%</strong><small>Verified trips</small></div>
+            </div>
+            <div class="float-card fc-2">
+              <small>How was your experience?</small>
+              <div class="emoji-row" id="emojiRow">
+                <button type="button" aria-label="Bad">😞</button>
+                <button type="button" aria-label="Okay">😐</button>
+                <button type="button" aria-label="Good">🙂</button>
+                <button type="button" aria-label="Great" class="active">😍</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="eyebrow">World Class Services</span>
+        <h2>Which Services We Provide</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=700&q=80&auto=format&fit=crop" alt="Group travel planning">
+            <div class="service-body">
+              <div class="icon-box"><i class="bi bi-people"></i></div>
+              <h5>Group Travel Planning</h5>
+              <p>We arrange every type of group tour — families, friends and corporate teams — end to end.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=700&q=80&auto=format&fit=crop" alt="Airplane above the clouds">
+            <div class="service-body">
+              <div class="icon-box"><i class="bi bi-airplane"></i></div>
+              <h5>Transport Solutions</h5>
+              <p>Flights, trains, private cars and transfers booked for you, with the best fares guaranteed.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 mx-md-auto reveal">
+          <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=700&q=80&auto=format&fit=crop" alt="Planning a trip with a map">
+            <div class="service-body">
+              <div class="icon-box"><i class="bi bi-compass"></i></div>
+              <h5>Expert Guidance</h5>
+              <p>Our local guides are always ready to help you discover hidden gems professionally.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section bg-cream" id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <div class="about-visual">
+            <div class="stats-col">
+              <div class="stat-box"><i class="bi bi-suitcase-lg"></i><div><strong class="counter" data-target="239">0</strong><small>Tour Packs</small></div></div>
+              <div class="stat-box active"><i class="bi bi-geo-alt"></i><div><strong class="counter" data-target="320">0</strong><small>Tour Destinations</small></div></div>
+              <div class="stat-box"><i class="bi bi-person-badge"></i><div><strong class="counter" data-target="400">0</strong><small>Travel Guides</small></div></div>
+              <div class="stat-box"><i class="bi bi-building"></i><div><strong class="counter" data-target="28">0</strong><small>Premium Resorts</small></div></div>
+            </div>
+            <div class="about-circle">
+              <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=700&q=80&auto=format&fit=crop" alt="Traveler on a mountain">
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <span class="eyebrow">About Us</span>
+          <h2 class="mb-3">Discover The Beauty Of Nature</h2>
+          <p class="text-muted-2">Aronno Travels is one of the most loved travel agencies for people who want to explore the world and try to make adventure part of their lives. From misty hills to turquoise beaches, we craft every journey around you.</p>
+          <div class="row g-3 my-3">
+            <div class="col-sm-6"><div class="feature-pill"><i class="bi bi-cash-coin"></i> No Booking Fee &amp; Rate Guarantee</div></div>
+            <div class="col-sm-6"><div class="feature-pill"><i class="bi bi-headset"></i> 24/7 Emergency Helpline</div></div>
+          </div>
+          <a href="#why" class="btn btn-brand">Know About Us <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATIONS SLIDER ============ -->
+  <section class="section" id="locations">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4 reveal">
+        <div>
+          <span class="eyebrow">Most Visited Locations</span>
+          <h2 class="mb-0">Choose Your Locations</h2>
+        </div>
+        <div class="slider-nav">
+          <button class="nav-btn" id="locPrev" aria-label="Previous"><i class="bi bi-chevron-double-left"></i></button>
+          <button class="nav-btn active" id="locNext" aria-label="Next"><i class="bi bi-chevron-double-right"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="container-fluid px-0">
+      <div class="loc-track" id="locTrack">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="section bg-cream" id="why">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <span class="eyebrow">Why Choose Us</span>
+          <h2 class="mb-4">Creating Memories You'll Want To Revisit</h2>
+          <div class="why-item">
+            <div class="icon-box sm"><i class="bi bi-search"></i></div>
+            <div>
+              <h6>Search and Booking Functionality</h6>
+              <p>Find, compare and book trips in minutes. Reviews from real travelers help you choose with confidence.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="icon-box sm"><i class="bi bi-map"></i></div>
+            <div>
+              <h6>Destination Guides and Reviews</h6>
+              <p>Hand-written guides for every destination, updated by our team on the ground.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="icon-box sm"><i class="bi bi-house-heart"></i></div>
+            <div>
+              <h6>Hotel Comparison and Booking</h6>
+              <p>We compare hundreds of hotels so you always get the best stay for your budget.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <div class="why-visual">
+            <div class="circle-big"><img src="https://images.unsplash.com/photo-1528127269322-539801943592?w=800&q=80&auto=format&fit=crop" alt="Boats in a scenic bay"></div>
+            <div class="circle-small"><img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=500&q=80&auto=format&fit=crop" alt="Friends hiking together"></div>
+            <div class="rotating-badge">
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <defs><path id="circlePath" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+                <text><textPath href="#circlePath">MAKE A TOUR NOW • MAKE A TOUR NOW •</textPath></text>
+              </svg>
+              <i class="bi bi-airplane-fill"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ POPULAR TOURS ============ -->
+  <section class="section" id="tours">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="eyebrow">Featured Tour</span>
+        <h2>Most Popular Tours</h2>
+      </div>
+      <div class="tour-filter text-center mb-4 reveal" id="tourFilter">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="asia">Asia</button>
+        <button data-filter="europe">Europe</button>
+        <button data-filter="america">America</button>
+        <button data-filter="africa">Africa &amp; Middle East</button>
+      </div>
+      <div class="row g-4" id="tourGrid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOG ============ -->
+  <section class="section bg-cream" id="blog">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4 reveal">
+        <div>
+          <span class="eyebrow">News &amp; Blogs</span>
+          <h2 class="mb-0">Destinations Near You</h2>
+        </div>
+        <a href="#blog" class="btn btn-brand">Read All Blogs <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="blog-card">
+            <div class="tags"><span>Travel</span><span>Booking</span></div>
+            <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=700&q=80&auto=format&fit=crop" alt="Traveler at an airport">
+            <div class="meta"><span><i class="bi bi-calendar3"></i> 15 Dec, 2026</span><span><i class="bi bi-clock"></i> 3 Min Read</span></div>
+            <h5>Fly Smarter: How To Find Cheap Flights Every Time</h5>
+            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal">
+          <article class="blog-card dark">
+            <div class="tags"><span>Travel</span></div>
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=700&q=80&auto=format&fit=crop" alt="Road trip van">
+            <div class="meta"><span><i class="bi bi-calendar3"></i> 10 Dec, 2026</span><span><i class="bi bi-clock"></i> 5 Min Read</span></div>
+            <h5>Explore, Journey, Discover: The Perfect Road Trip</h5>
+            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4 mx-md-auto reveal">
+          <article class="blog-card">
+            <div class="tags"><span>Travel</span><span>Holiday</span></div>
+            <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=700&q=80&auto=format&fit=crop" alt="Tropical beach">
+            <div class="meta"><span><i class="bi bi-calendar3"></i> 02 Dec, 2026</span><span><i class="bi bi-clock"></i> 4 Min Read</span></div>
+            <h5>Creative Holidays: Build Your Own Kind Of Getaway</h5>
+            <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-head text-center reveal">
+        <span class="eyebrow">Customer's Feedback</span>
+        <h2>What Our Visitors Say</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 reveal">
+          <div class="testi-card">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80&auto=format&fit=crop&crop=faces" alt="Nadia Rahman">
+              <div class="flex-grow-1"><h6>Nadia Rahman</h6><small>UI/UX Designer</small></div>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            </div>
+            <p><i class="bi bi-quote"></i> Booking my Bali vacation here was a breeze. Every transfer was on time and the hotel was even better than the photos.</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal">
+          <div class="testi-card">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80&auto=format&fit=crop&crop=faces" alt="Arif Hossain">
+              <div class="flex-grow-1"><h6>Arif Hossain</h6><small>Software Engineer</small></div>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+            </div>
+            <p><i class="bi bi-quote"></i> The guide in Tokyo knew every hidden ramen spot. Great value for money and the support team answered at 2 AM!</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal">
+          <div class="testi-card">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80&auto=format&fit=crop&crop=faces" alt="Sara Ahmed">
+              <div class="flex-grow-1"><h6>Sara Ahmed</h6><small>Financial Analyst</small></div>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            </div>
+            <p><i class="bi bi-quote"></i> Our family trip to Santorini was perfectly planned. The kids still talk about the sunset cruise. Highly recommended!</p>
+          </div>
+        </div>
+        <div class="col-md-6 reveal">
+          <div class="testi-card">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&q=80&auto=format&fit=crop&crop=faces" alt="Tanvir Islam">
+              <div class="flex-grow-1"><h6>Tanvir Islam</h6><small>Marketing Manager</small></div>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+            </div>
+            <p><i class="bi bi-quote"></i> I booked a corporate retreat for 40 people. Zero stress, clear pricing and an unforgettable experience for my team.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING FORM (with email verification) ============ -->
+  <section class="section bg-cream" id="booking">
+    <div class="container">
+      <div class="row g-5 align-items-stretch">
+        <div class="col-lg-5 reveal">
+          <span class="eyebrow">Book Your Trip</span>
+          <h2 class="mb-3">Plan Your Next Adventure With Us</h2>
+          <p class="text-muted-2">Fill in the form and our travel experts will send you a personalised plan within 24 hours. We verify your email first so your itinerary always reaches the right inbox.</p>
+          <ul class="contact-list">
+            <li><i class="bi bi-telephone"></i><div><small>Call Us</small><strong>+880 1700 000 000</strong></div></li>
+            <li><i class="bi bi-envelope"></i><div><small>Email Us</small><strong>hello@aronnotravels.com</strong></div></li>
+            <li><i class="bi bi-clock"></i><div><small>Office Hours</small><strong>Sat – Thu, 9:00 AM – 8:00 PM</strong></div></li>
+          </ul>
+        </div>
+        <div class="col-lg-7 reveal">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="steps mb-4">
+              <div class="step active" data-step="1"><span>1</span> Verify Email</div>
+              <div class="step-line"></div>
+              <div class="step" data-step="2"><span>2</span> Trip Details</div>
+            </div>
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="fullName" class="form-label">Full Name *</label>
+                <input type="text" class="form-control" id="fullName" placeholder="e.g. Nadia Rahman" required minlength="3">
+                <div class="invalid-feedback">Please enter your full name (at least 3 letters).</div>
+              </div>
+              <div class="col-md-6">
+                <label for="phone" class="form-label">Phone *</label>
+                <input type="tel" class="form-control" id="phone" placeholder="+8801XXXXXXXXX" required pattern="^\+?[0-9\s\-]{8,16}$">
+                <div class="invalid-feedback">Please enter a valid phone number.</div>
+              </div>
+
+              <!-- Email + verification -->
+              <div class="col-12">
+                <label for="email" class="form-label">Email Address *</label>
+                <div class="input-group has-validation">
+                  <span class="input-group-text"><i class="bi bi-envelope"></i></span>
+                  <input type="email" class="form-control" id="email" placeholder="you@example.com" required autocomplete="email">
+                  <button class="btn btn-brand" type="button" id="sendCodeBtn">Send Code</button>
+                  <div class="invalid-feedback" id="emailFeedback">Please enter a valid email address.</div>
+                </div>
+                <div class="email-hint" id="emailHint"></div>
+              </div>
+
+              <div class="col-12 d-none" id="otpWrap">
+                <label class="form-label">Enter the 6-digit code sent to <strong id="otpEmail"></strong></label>
+                <div class="otp-inputs" id="otpInputs">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 1">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 2">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 3">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 4">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 5">
+                  <input type="text" inputmode="numeric" maxlength="1" aria-label="Digit 6">
+                  <button type="button" class="btn btn-dark" id="verifyBtn">Verify</button>
+                </div>
+                <div class="d-flex justify-content-between mt-2 small">
+                  <span id="otpMsg" class="text-muted-2"></span>
+                  <button type="button" class="btn btn-link p-0 small" id="resendBtn" disabled>Resend code</button>
+                </div>
+              </div>
+
+              <div class="col-12 d-none" id="verifiedBadge">
+                <div class="verified"><i class="bi bi-patch-check-fill"></i> Email verified! Now fill in your trip details.</div>
+              </div>
+
+              <!-- Trip details (locked until verified) -->
+              <fieldset class="col-12 trip-details" id="tripDetails" disabled>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="destination" class="form-label">Destination *</label>
+                    <select class="form-select" id="destination" required>
+                      <option value="">Choose a destination…</option>
+                    </select>
+                    <div class="invalid-feedback">Please choose a destination.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="travelDate" class="form-label">Travel Date *</label>
+                    <input type="date" class="form-control" id="travelDate" required>
+                    <div class="invalid-feedback">Please choose a future date.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="travelers" class="form-label">Travelers *</label>
+                    <input type="number" class="form-control" id="travelers" min="1" max="50" value="2" required>
+                    <div class="invalid-feedback">Between 1 and 50 travelers.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="budget" class="form-label">Budget (per person)</label>
+                    <select class="form-select" id="budget">
+                      <option>Under $300</option>
+                      <option selected>$300 – $600</option>
+                      <option>$600 – $1000</option>
+                      <option>$1000+</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="3" placeholder="Tell us about your dream trip…"></textarea>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="terms" required>
+                      <label class="form-check-label" for="terms">I agree to the terms &amp; privacy policy.</label>
+                      <div class="invalid-feedback">You must agree before submitting.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-brand btn-lg w-100" id="submitBtn">Request Booking <i class="bi bi-send"></i></button>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="section newsletter" id="newsletter">
+    <div class="container text-center reveal">
+      <span class="eyebrow">Subscribe Newsletter</span>
+      <h2>Get Special Offers And<br>More From Aronno Travels</h2>
+      <form class="news-form" id="newsForm" novalidate>
+        <input type="email" class="form-control" id="newsEmail" placeholder="Enter your mail address" required>
+        <button type="submit" class="btn btn-brand">Subscribe <i class="bi bi-arrow-right"></i></button>
+      </form>
+      <div class="news-msg" id="newsMsg"></div>
+      <div class="form-check d-inline-flex gap-2 mt-2">
+        <input class="form-check-input" type="checkbox" id="newsAgree" checked>
+        <label class="form-check-label small" for="newsAgree">By signing up you agree to our <a href="#">Privacy Policy</a></label>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand" href="#home"><i class="bi bi-airplane-fill"></i> Aronno<span>Travels</span></a>
+          <p class="mt-3">12 Gulshan Avenue, Dhaka 1212, Bangladesh</p>
+          <p class="mb-1"><a href="tel:+8801700000000">+880 1700 000 000</a></p>
+          <p><a href="mailto:hello@aronnotravels.com">hello@aronnotravels.com</a></p>
+          <div class="social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>About Us</h6>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#tours">Tours</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6>Quick Links</h6>
+          <ul>
+            <li><a href="#booking">Contact Us</a></li>
+            <li><a href="#tours">Pricing Plan</a></li>
+            <li><a href="#blog">Latest Blogs</a></li>
+            <li><a href="#">FAQ Questions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6>Instagram Post</h6>
+          <div class="insta-grid" id="instaGrid"><!-- filled by JS --></div>
+        </div>
+      </div>
+      <div class="copyright">© <span id="year"></span> Aronno Travels. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Toasts -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastBox"></div>
+
+  <!-- Success modal -->
+  <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content text-center p-4">
+        <div class="success-icon"><i class="bi bi-check2-circle"></i></div>
+        <h4 class="mt-3">Booking Request Sent!</h4>
+        <p class="text-muted-2" id="successText"></p>
+        <button type="button" class="btn btn-brand mx-auto" data-bs-dismiss="modal">Great, thanks!</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
